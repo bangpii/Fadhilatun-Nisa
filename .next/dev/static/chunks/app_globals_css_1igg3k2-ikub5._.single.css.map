@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/globals.css"],"sourcesContent":["body {\n  margin: 0;\n  background: #fff;\n  color: #000;\n}\n\nmain {\n  padding: 2rem;\n}\n\n.font-poppins {\n  font-family: var(--font-poppins), sans-serif;\n}\n\n.font-great-vibes {\n  font-family: var(--font-great-vibes), cursive;\n}\n\n.font-cormorant-infant {\n  font-family: var(--font-cormorant-infant), serif;\n}\n"],"names":[],"mappings":"AAAA;;;;;;AAMA;;;;AAIA;;;;AAIA;;;;AAIA"}}]
+}

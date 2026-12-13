@@ -1,0 +1,24 @@
+/* [project]/app/globals.css [app-client] (css) */
+body {
+  color: #000;
+  background: #fff;
+  margin: 0;
+}
+
+main {
+  padding: 2rem;
+}
+
+.font-poppins {
+  font-family: var(--font-poppins), sans-serif;
+}
+
+.font-great-vibes {
+  font-family: var(--font-great-vibes), cursive;
+}
+
+.font-cormorant-infant {
+  font-family: var(--font-cormorant-infant), serif;
+}
+
+/*# sourceMappingURL=app_globals_css_1igg3k2-ikub5._.single.css.map*/

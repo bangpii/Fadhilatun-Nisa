@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///home/baihaqie/Documents/project/SeruSeruan/FadhilatunNisa/app/page.tsx"],"sourcesContent":["export default function Home() {\n  return (\n    <main>\n      <p className=\"font-poppins\">Hello World</p>\n      <p className=\"font-great-vibes\">Hello World</p>\n      <p className=\"font-cormorant-infant\">Hello World</p>\n    </main>\n  );\n}\n"],"names":["Home","className"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;;0BACC,8OAAC;gBAAEC,WAAU;0BAAe;;;;;;0BAC5B,8OAAC;gBAAEA,WAAU;0BAAmB;;;;;;0BAChC,8OAAC;gBAAEA,WAAU;0BAAwB;;;;;;;;;;;;AAG3C"}}]
+}

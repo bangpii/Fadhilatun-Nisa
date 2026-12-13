@@ -1,0 +1,10 @@
+{
+  "description": "A romantic birthday keepsake for your girlfriend, bringing four shared photos to life with personal stories in an elegant interactive memory folder.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
