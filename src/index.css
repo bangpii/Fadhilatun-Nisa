@@ -666,6 +666,11 @@
     transform-style: preserve-3d;
 }
 
+/* While the photos are still flying out, they ignore hover and taps; .is-ready is added by App.tsx once they have settled. */
+.folder-scene.is-open:not(.is-ready) .prints {
+    pointer-events: none;
+}
+
 .folder-scene.is-open .memory-print {
     z-index: 31;
     width: 48%;

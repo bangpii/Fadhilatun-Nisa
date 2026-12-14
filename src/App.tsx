@@ -11,6 +11,7 @@ type Memory = {
 const HER_NAME = "Fadhilatun Nisa";
 const DATE = "14 Desember 2026";
 const YEAR = "2026";
+const PRINTS_SETTLE_MS = 1700; // longest print transition: 0.61s delay + 1s duration
 
 const memories: Memory[] = [
   {
@@ -350,6 +351,17 @@ export default function App() {
 
   useBackgroundMusic(open);
 
+  /* The photos fly out one by one (last one ends ~1.6s after opening). They only react to hover/tap once settled. */
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    if (!open) {
+      setReady(false);
+      return;
+    }
+    const timer = window.setTimeout(() => setReady(true), PRINTS_SETTLE_MS);
+    return () => window.clearTimeout(timer);
+  }, [open]);
+
   const closeStory = useCallback(() => setActiveMemory(null), []);
   const changeStory = useCallback((index: number) => setActiveMemory(index), []);
 
@@ -408,7 +420,7 @@ export default function App() {
       <section className="folder-zone" aria-label="Folder kenangan ulang tahun">
         <div
           ref={folderRef}
-          className={`folder-scene${open ? " is-open" : ""}`}
+          className={`folder-scene${open ? " is-open" : ""}${ready ? " is-ready" : ""}`}
           onClick={() => {
             if (!open) setOpen(true);
           }}
