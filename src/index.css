@@ -1564,6 +1564,46 @@
     }
 }
 
+/* Desktop: the open book (flipped cover on the left + photos on the right, about 2.65x the folder width)
+   and the two side notes share one row. The folder width is derived from the space the notes leave free,
+   so nothing overlaps at any browser zoom level (100%, 120%, 150%...). */
+@media (min-width: 1000px) and (min-height: 700px) {
+    .memory-stage {
+        --edge: clamp(24px, 3vw, 64px);
+        --note-w: clamp(200px, 19vw, 320px);
+        --note-gap: clamp(20px, 2.4vw, 44px);
+    }
+
+    .side-note {
+        width: var(--note-w);
+        font-size: clamp(10.5px, 0.78vw, 12px);
+    }
+
+    .side-note span {
+        font-size: clamp(26px, 2.1vw, 34px);
+    }
+
+    .side-note--left {
+        left: var(--edge);
+    }
+
+    .side-note--right {
+        right: var(--edge);
+    }
+
+    .folder-scene {
+        --folder-w: clamp(180px, calc((100vw - 2 * (var(--edge) + var(--note-w) + var(--note-gap))) / 2.65), 390px);
+        transition:
+            transform 0.65s cubic-bezier(0.2, 0.82, 0.2, 1),
+            translate 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    /* The flipped cover makes the open book heavier on the left; nudge it so it sits centred between the notes. */
+    .folder-scene.is-open {
+        translate: calc(var(--folder-w) * 0.16) 0;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .dust i {
         display: none;
